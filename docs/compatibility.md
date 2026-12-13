@@ -52,7 +52,7 @@ Verified on 2026-08-30 with Deno 2.9.5 and Docker Engine 29.7.2.
 
 ## Media tools
 
-- yt-dlp: 2026.06.09 zipapp, downloaded with its release SHA-256 checksum.
+- yt-dlp: 2026.12.06 zipapp, downloaded with its release SHA-256 checksum.
 - FFmpeg/ffprobe: Debian stable package in the worker image.
 - Python: Debian `python3`, used only to execute the yt-dlp zipapp. No application
   service, contract, or domain code is Python.

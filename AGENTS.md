@@ -17,7 +17,7 @@
 
 ## Working rules
 
-- Use Deno 2.9.5 and Docker Compose v2. Keep application code in TypeScript; yt-dlp, FFmpeg, and
+- Use Deno 2.9.9 and Docker Compose v2. Keep application code in TypeScript; yt-dlp, FFmpeg, and
   ffprobe remain fixed-argument external worker tools.
 - Keep the backend independent of Telegram. Normal automated tests must use fixture media and the
   fake Telegram server; they must not contact live X or Telegram endpoints.

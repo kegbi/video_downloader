@@ -1,6 +1,6 @@
 import { createRoute, OpenAPIHono, z } from "@hono/zod-openapi";
-import { bodyLimit } from "npm:hono@4.13.14/body-limit";
-import { secureHeaders } from "npm:hono@4.13.14/secure-headers";
+import { bodyLimit } from "npm:hono@4.13.24/body-limit";
+import { secureHeaders } from "npm:hono@4.13.24/secure-headers";
 import type { AppConfig } from "../../packages/config/mod.ts";
 import {
   accessDecisionNotificationLeaseSchema,

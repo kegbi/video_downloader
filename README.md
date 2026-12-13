@@ -37,7 +37,7 @@ credentials. Telegram delivery retries never redownload an artifact.
 ## Local quick start
 
 Requirements: Docker with Compose v2. The host-side quality commands additionally require Deno
-2.9.5.
+2.9.9.
 
 ```sh
 docker compose up --build -d

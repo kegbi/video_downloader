@@ -13,15 +13,15 @@ approved inventory at build time.
 | `drizzle-kit` | 0.31.10 | MIT |
 | `drizzle-orm` | 0.45.2 | Apache-2.0 |
 | `grammy` | 1.45.1 | MIT |
-| `hono` | 4.13.14 | MIT |
+| `hono` | 4.13.24 | MIT |
 | `postgres` | 3.4.9 | Unlicense |
 | `zod` | 4.6.7 | MIT |
 | `@std/assert` | 1.0.16 | MIT |
 | `@std/path` | 1.1.4 | MIT |
 
-Container/tool components are pinned separately in `Dockerfile` and `compose.yaml`: Deno 2.9.5,
-PostgreSQL 17.12, RabbitMQ 4.3.8, RustFS 1.0.7, Grafana Loki 3.7.10 (AGPL-3.0), Prometheus
-3.13.5 (Apache-2.0), yt-dlp 2026.06.09 (SHA-256 verified), and the Debian FFmpeg package from the
+Container/tool components are pinned separately in `Dockerfile` and `compose.yaml`: Deno 2.9.9,
+PostgreSQL 17.12, RabbitMQ 4.3.8, RustFS 1.0.7, Grafana Loki 3.7.11 (AGPL-3.0), Prometheus
+3.13.7 (Apache-2.0), yt-dlp 2026.12.06 (SHA-256 verified), and the Debian FFmpeg package from the
 pinned Deno base image.
 
 The optional local service is built from official source rather than a third-party image:

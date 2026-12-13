@@ -10,7 +10,7 @@
     "@std/path": "jsr:@std/path@1.1.4",
     "drizzle-orm": "npm:drizzle-orm@0.45.2",
     "grammy": "npm:grammy@1.45.1",
-    "hono": "npm:hono@4.13.14",
+    "hono": "npm:hono@4.13.24",
     "postgres": "npm:postgres@3.4.9",
     "zod": "npm:zod@4.6.7"
   },

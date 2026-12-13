@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.9
-ARG DENO_VERSION=2.9.5
+ARG DENO_VERSION=2.9.9
 
 FROM denoland/deno:${DENO_VERSION} AS dependencies
 WORKDIR /app
@@ -36,8 +36,8 @@ CMD ["deno", "task", "api"]
 
 FROM runtime-base AS worker-root
 USER root
-ARG YTDLP_VERSION=2026.06.09
-ARG YTDLP_SHA256=e5d57466682cfa9d61e9cf7c8a4f09b00f4a62af37d3bbdc4bcffdf63615feac
+ARG YTDLP_VERSION=2026.12.06
+ARG YTDLP_SHA256=72dc239eb5d7706361f166198753981d5353ef2d44672d0a5034a57ce595b26d
 RUN apt-get update \
     && apt-get install --yes --no-install-recommends ca-certificates curl ffmpeg python3 \
     && curl --fail --location --output /usr/local/bin/yt-dlp "https://github.com/yt-dlp/yt-dlp/releases/download/${YTDLP_VERSION}/yt-dlp" \

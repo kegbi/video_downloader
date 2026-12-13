@@ -7,10 +7,10 @@
     "npm:@aws-sdk/client-s3@3.1108.0": "3.1108.0",
     "npm:@aws-sdk/lib-storage@3.1108.0": "3.1108.0_@aws-sdk+client-s3@3.1108.0",
     "npm:@cloudamqp/amqp-client@4.0.0": "4.0.0",
-    "npm:@hono/zod-openapi@1.5.2": "1.5.2_hono@4.13.14_zod@4.6.7",
+    "npm:@hono/zod-openapi@1.5.2": "1.5.2_hono@4.13.24_zod@4.6.7",
     "npm:drizzle-orm@0.45.2": "0.45.2_postgres@3.4.9",
     "npm:grammy@1.45.1": "1.45.1",
-    "npm:hono@4.13.14": "4.13.14",
+    "npm:hono@4.13.24": "4.13.24",
     "npm:postgres@3.4.9": "3.4.9",
     "npm:zod@4.6.7": "4.6.7"
   },
@@ -257,7 +257,7 @@
     "@grammyjs/types@4.0.0": {
       "integrity": "sha512-Z8lDLTvOlo12e5Vnly/vQh3JC9ppaitS1dGZ3w068gNitOd/y8tTSiib+Xm38aBGbtYGmUZwOc6afYrLs2CSTg=="
     },
-    "@hono/zod-openapi@1.5.2_hono@4.13.14_zod@4.6.7": {
+    "@hono/zod-openapi@1.5.2_hono@4.13.24_zod@4.6.7": {
       "integrity": "sha512-FPlspM6+qObGoMfux+0SSE0of0tGO+BVo3havhKzZMxRyz/ql89kuCd/7POd70aW3T4kz/aVL6gNZ6sVd0ItUQ==",
       "dependencies": [
         "@asteasolutions/zod-to-openapi",
@@ -267,7 +267,7 @@
         "zod"
       ]
     },
-    "@hono/zod-validator@0.9.0_hono@4.13.14_zod@4.6.7": {
+    "@hono/zod-validator@0.9.0_hono@4.13.24_zod@4.6.7": {
       "integrity": "sha512-n0ZSXmCiHVIp4Y5wlOOyZCeTd/rsawA/qW1cipB8QOYKZ9N8Tk0nZUZCXho9cu374AN4JpDNKioNKBJ/W+LBug==",
       "dependencies": [
         "hono",
@@ -279,7 +279,8 @@
       "dependencies": [
         "@smithy/types",
         "tslib"
-      ]
+      ],
+      "deprecated": true
     },
     "@smithy/credential-provider-imds@4.5.0": {
       "integrity": "sha512-2jsPi+7Zv2hSzD9IXR9D7DTqSn7mv4XalzRm+bESh53jiaUS3NKEUbpQFTJP0HhQy9qzZvluxQ3yS24zdRrqsA==",
@@ -368,8 +369,8 @@
         "node-fetch"
       ]
     },
-    "hono@4.13.14": {
-      "integrity": "sha512-yhRLQ21U6qa9Hsu2N7Qcbh8tE+WKEcoErjIo56LeSGiGXGp9sA7UpE86Ui9uexb61KakiGwuHMn2QdV7w6i6kQ=="
+    "hono@4.13.24": {
+      "integrity": "sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg=="
     },
     "ieee754@1.2.1": {
       "integrity": "sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA=="
@@ -456,7 +457,7 @@
       "npm:@hono/zod-openapi@1.5.2",
       "npm:drizzle-orm@0.45.2",
       "npm:grammy@1.45.1",
-      "npm:hono@4.13.14",
+      "npm:hono@4.13.24",
       "npm:postgres@3.4.9",
       "npm:zod@4.6.7"
     ]
